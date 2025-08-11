@@ -1,0 +1,104 @@
+<div class="container mt-3">
+  <button class="btn btn-success" routerLink="/employee">
+    Back to Employees
+  </button>
+  <form [formGroup]="employeeForm" (ngSubmit)="onSubmit()">
+    <div class="mb-3">
+      <label>Employee Code</label>
+      <input type="text" class="form-control" formControlName="employeeCode" />
+    </div>
+
+    <div class="mb-3">
+      <label>Employee Name</label>
+      <input type="text" class="form-control" formControlName="employeeName" />
+    </div>
+
+    <table class="table table-bordered">
+      <thead>
+        <tr>
+          <th>Property Name</th>
+          <th>Required</th>
+          <th>Type</th>
+          <th>Value</th>
+        </tr>
+      </thead>
+      <tbody formArrayName="additionalProperties">
+        <tr
+          *ngFor="let prop of additionalProperties.controls; let i = index"
+          [formGroupName]="i"
+        >
+          <!-- Name -->
+          <td>
+            <input
+              type="text"
+              class="form-control"
+              formControlName="name"
+              (blur)="onPropertyNameSet(i)"
+              [readonly]="prop.get('isExisting')?.value"
+            />
+          </td>
+
+          <!-- Required -->
+          <td>
+            <input
+              type="checkbox"
+              formControlName="isRequired"
+              [disabled]="prop.get('isExisting')?.value"
+            />
+          </td>
+
+          <!-- Type -->
+          <td>
+            <select
+              class="form-control"
+              formControlName="type"
+              [disabled]="prop.get('isExisting')?.value"
+            >
+              <option [ngValue]="0">String</option>
+              <option [ngValue]="1">Integer</option>
+              <option [ngValue]="2">Date</option>
+              <option [ngValue]="3">Dropdown</option>
+            </select>
+          </td>
+
+          <!-- Value -->
+          <td [formGroup]="employeePropertiesValues">
+            <input
+              *ngIf="prop.get('type')?.value === 0"
+              type="text"
+              class="form-control"
+              [formControlName]="prop.get('name')?.value"
+            />
+
+            <input
+              *ngIf="prop.get('type')?.value === 1"
+              type="number"
+              class="form-control"
+              [formControlName]="prop.get('name')?.value"
+            />
+
+            <input
+              *ngIf="prop.get('type')?.value === 2"
+              type="date"
+              class="form-control"
+              [formControlName]="prop.get('name')?.value"
+            />
+
+            <input
+              *ngIf="prop.get('type')?.value === 3"
+              type="text"
+              class="form-control"
+              [formControlName]="prop.get('name')?.value"
+              placeholder="Enter value"
+            />
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <button type="button" class="btn btn-secondary" (click)="addProperty()">
+      Add New Property
+    </button>
+    <button type="submit" class="btn btn-primary">Save</button>
+  </form>
+</div>

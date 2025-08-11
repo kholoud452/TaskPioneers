@@ -1,0 +1,162 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VSProjects\\TaskPioneers\\Backend\\TaskBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB32BD6-0B67-49F2-A4A1-3747857D22D6}|TaskBackend\\TaskBackend.csproj|d:\\vsprojects\\taskpioneers\\backend\\taskbackend\\taskbackend\\services\\empservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB32BD6-0B67-49F2-A4A1-3747857D22D6}|TaskBackend\\TaskBackend.csproj|solutionrelative:taskbackend\\services\\empservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB32BD6-0B67-49F2-A4A1-3747857D22D6}|TaskBackend\\TaskBackend.csproj|d:\\vsprojects\\taskpioneers\\backend\\taskbackend\\taskbackend\\models\\additionalproperties.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB32BD6-0B67-49F2-A4A1-3747857D22D6}|TaskBackend\\TaskBackend.csproj|solutionrelative:taskbackend\\models\\additionalproperties.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB32BD6-0B67-49F2-A4A1-3747857D22D6}|TaskBackend\\TaskBackend.csproj|d:\\vsprojects\\taskpioneers\\backend\\taskbackend\\taskbackend\\controllers\\additionalpropertiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB32BD6-0B67-49F2-A4A1-3747857D22D6}|TaskBackend\\TaskBackend.csproj|solutionrelative:taskbackend\\controllers\\additionalpropertiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB32BD6-0B67-49F2-A4A1-3747857D22D6}|TaskBackend\\TaskBackend.csproj|d:\\vsprojects\\taskpioneers\\backend\\taskbackend\\taskbackend\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB32BD6-0B67-49F2-A4A1-3747857D22D6}|TaskBackend\\TaskBackend.csproj|solutionrelative:taskbackend\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB32BD6-0B67-49F2-A4A1-3747857D22D6}|TaskBackend\\TaskBackend.csproj|d:\\vsprojects\\taskpioneers\\backend\\taskbackend\\taskbackend\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB32BD6-0B67-49F2-A4A1-3747857D22D6}|TaskBackend\\TaskBackend.csproj|solutionrelative:taskbackend\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB32BD6-0B67-49F2-A4A1-3747857D22D6}|TaskBackend\\TaskBackend.csproj|d:\\vsprojects\\taskpioneers\\backend\\taskbackend\\taskbackend\\reposatory\\emprepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB32BD6-0B67-49F2-A4A1-3747857D22D6}|TaskBackend\\TaskBackend.csproj|solutionrelative:taskbackend\\reposatory\\emprepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 285,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdditionalPropertiesController.cs",
+              "DocumentMoniker": "D:\\VSProjects\\TaskPioneers\\Backend\\TaskBackend\\TaskBackend\\Controllers\\AdditionalPropertiesController.cs",
+              "RelativeDocumentMoniker": "TaskBackend\\Controllers\\AdditionalPropertiesController.cs",
+              "ToolTip": "D:\\VSProjects\\TaskPioneers\\Backend\\TaskBackend\\TaskBackend\\Controllers\\AdditionalPropertiesController.cs",
+              "RelativeToolTip": "TaskBackend\\Controllers\\AdditionalPropertiesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:26:18.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "D:\\VSProjects\\TaskPioneers\\Backend\\TaskBackend\\TaskBackend\\Services\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "TaskBackend\\Services\\IEmployeeService.cs",
+              "ToolTip": "D:\\VSProjects\\TaskPioneers\\Backend\\TaskBackend\\TaskBackend\\Services\\IEmployeeService.cs",
+              "RelativeToolTip": "TaskBackend\\Services\\IEmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:16:07.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmpService.cs",
+              "DocumentMoniker": "D:\\VSProjects\\TaskPioneers\\Backend\\TaskBackend\\TaskBackend\\Services\\EmpService.cs",
+              "RelativeDocumentMoniker": "TaskBackend\\Services\\EmpService.cs",
+              "ToolTip": "D:\\VSProjects\\TaskPioneers\\Backend\\TaskBackend\\TaskBackend\\Services\\EmpService.cs*",
+              "RelativeToolTip": "TaskBackend\\Services\\EmpService.cs*",
+              "ViewState": "AgIAAHAAAACAyczMzMwiwCQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T14:48:43.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdditionalProperties.cs",
+              "DocumentMoniker": "D:\\VSProjects\\TaskPioneers\\Backend\\TaskBackend\\TaskBackend\\Models\\AdditionalProperties.cs",
+              "RelativeDocumentMoniker": "TaskBackend\\Models\\AdditionalProperties.cs",
+              "ToolTip": "D:\\VSProjects\\TaskPioneers\\Backend\\TaskBackend\\TaskBackend\\Models\\AdditionalProperties.cs",
+              "RelativeToolTip": "TaskBackend\\Models\\AdditionalProperties.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T18:54:13.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmpRepo.cs",
+              "DocumentMoniker": "D:\\VSProjects\\TaskPioneers\\Backend\\TaskBackend\\TaskBackend\\Reposatory\\EmpRepo.cs",
+              "RelativeDocumentMoniker": "TaskBackend\\Reposatory\\EmpRepo.cs",
+              "ToolTip": "D:\\VSProjects\\TaskPioneers\\Backend\\TaskBackend\\TaskBackend\\Reposatory\\EmpRepo.cs",
+              "RelativeToolTip": "TaskBackend\\Reposatory\\EmpRepo.cs",
+              "ViewState": "AgIAABEAAACAy8zMzMwiwBwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T20:02:09.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\VSProjects\\TaskPioneers\\Backend\\TaskBackend\\TaskBackend\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "TaskBackend\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\VSProjects\\TaskPioneers\\Backend\\TaskBackend\\TaskBackend\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "TaskBackend\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAB4AAABA/f////8fwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T15:01:38.134Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 115,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
